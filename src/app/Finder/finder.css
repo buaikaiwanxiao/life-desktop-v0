@@ -1,0 +1,287 @@
+.finder-panel {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.finder-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.finder-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.finder-seed-btn {
+  padding: 6px 12px;
+  font-size: 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  background: #f0f0f0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.finder-seed-btn:hover:not(:disabled) {
+  background: #e0e0e0;
+}
+
+.finder-seed-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.finder-search {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.finder-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.finder-input:focus {
+  outline: none;
+  border-color: #007aff;
+}
+
+.finder-search-btn {
+  padding: 8px 16px;
+  border: 1px solid #007aff;
+  border-radius: 4px;
+  background: #007aff;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.finder-search-btn:hover:not(:disabled) {
+  background: #0056cc;
+}
+
+.finder-search-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.finder-results {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.finder-section {
+  margin-bottom: 24px;
+}
+
+.finder-section h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+}
+
+.finder-card {
+  padding: 12px;
+  margin-bottom: 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fafafa;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.finder-card:hover {
+  background: #f0f0f0;
+  border-color: #007aff;
+}
+
+.finder-card-title {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.finder-card-summary {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.finder-card-evidence {
+  font-size: 11px;
+  color: #007aff;
+  margin-bottom: 8px;
+  padding: 4px 8px;
+  background: #e8f4ff;
+  border-radius: 3px;
+}
+
+.finder-card-evidence mark {
+  background: #ffeb3b;
+  padding: 0 2px;
+}
+
+.finder-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.finder-tag {
+  display: inline-block;
+  padding: 2px 6px;
+  font-size: 10px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  color: #666;
+}
+
+.finder-detail-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.finder-detail {
+  width: 90%;
+  max-width: 600px;
+  max-height: 80vh;
+  background: white;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.finder-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.finder-detail-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.finder-close-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.finder-close-btn:hover {
+  background: #f0f0f0;
+}
+
+.finder-detail-content {
+  padding: 16px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.finder-detail-meta {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 12px;
+  color: #666;
+}
+
+.finder-detail-type {
+  padding: 2px 8px;
+  background: #e0e0e0;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+
+.finder-detail-summary {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #f8f8f8;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.finder-detail-body {
+  margin-bottom: 16px;
+  line-height: 1.6;
+  font-size: 14px;
+  color: #333;
+}
+
+.finder-detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.finder-detail-source {
+  font-size: 12px;
+  color: #666;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .finder-panel {
+    background: #1e1e1e;
+    color: #e0e0e0;
+  }
+
+  .finder-card {
+    background: #2a2a2a;
+    border-color: #3a3a3a;
+  }
+
+  .finder-card:hover {
+    background: #3a3a3a;
+    border-color: #007aff;
+  }
+
+  .finder-detail {
+    background: #2a2a2a;
+    color: #e0e0e0;
+  }
+
+  .finder-detail-header {
+    border-bottom-color: #3a3a3a;
+  }
+
+  .finder-detail-summary {
+    background: #333;
+  }
+}
+

@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for orb and panel windows",
+  "windows": ["orb", "panel"],
+  "permissions": [
+    "core:default",
+    "opener:default"
+  ]
+}
